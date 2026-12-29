@@ -1,0 +1,957 @@
+{
+ "season": {
+  "cards": [
+   {
+    "md": 1,
+    "minute": "",
+    "player": "Kafú",
+    "type": "yellow"
+   },
+   {
+    "md": 1,
+    "minute": "",
+    "player": "Conceição",
+    "type": "yellow"
+   },
+   {
+    "md": 2,
+    "minute": "",
+    "player": "Singh",
+    "type": "yellow"
+   },
+   {
+    "md": 2,
+    "minute": "",
+    "player": "Conceição",
+    "type": "yellow"
+   },
+   {
+    "md": 2,
+    "minute": "",
+    "player": "Tavares (unclear which)",
+    "type": "yellow"
+   },
+   {
+    "md": 2,
+    "minute": "56",
+    "note": "Straight red after a VAR review; banned for six matches by the Cyprus FA.",
+    "player": "Kafú",
+    "type": "red"
+   },
+   {
+    "md": 3,
+    "minute": "",
+    "player": "João Tavares",
+    "type": "yellow"
+   },
+   {
+    "md": 3,
+    "minute": "",
+    "player": "Gomes",
+    "type": "yellow"
+   },
+   {
+    "md": 3,
+    "minute": "",
+    "player": "Oudin",
+    "type": "yellow"
+   },
+   {
+    "md": 3,
+    "minute": "",
+    "player": "Neofytou",
+    "type": "yellow"
+   },
+   {
+    "md": 3,
+    "minute": "",
+    "player": "Antoniou",
+    "type": "yellow"
+   },
+   {
+    "md": 4,
+    "minute": "",
+    "player": "Zaír Tavares",
+    "type": "yellow"
+   },
+   {
+    "md": 6,
+    "minute": "",
+    "player": "Gomes",
+    "type": "yellow"
+   },
+   {
+    "md": 7,
+    "minute": "45+3",
+    "player": "Singh",
+    "type": "yellow"
+   },
+   {
+    "md": 7,
+    "minute": "69",
+    "player": "João Tavares",
+    "type": "yellow"
+   },
+   {
+    "md": 7,
+    "minute": "78",
+    "player": "Antoniou",
+    "type": "yellow"
+   },
+   {
+    "md": 8,
+    "minute": "",
+    "player": "Gomes",
+    "type": "yellow"
+   },
+   {
+    "md": 8,
+    "minute": "",
+    "player": "Antoniou",
+    "type": "yellow"
+   },
+   {
+    "md": 8,
+    "minute": "",
+    "player": "Davor",
+    "type": "yellow"
+   },
+   {
+    "md": 8,
+    "minute": "",
+    "player": "Conceição",
+    "type": "yellow"
+   },
+   {
+    "md": 9,
+    "minute": "60",
+    "player": "Paroutis",
+    "type": "yellow"
+   },
+   {
+    "md": 10,
+    "minute": "",
+    "player": "Singh",
+    "type": "yellow"
+   },
+   {
+    "md": 11,
+    "minute": "",
+    "player": "Gomes",
+    "type": "yellow"
+   },
+   {
+    "md": 12,
+    "minute": "20",
+    "player": "Bruno Almeida",
+    "type": "yellow"
+   },
+   {
+    "md": 12,
+    "minute": "28",
+    "player": "João Tavares",
+    "type": "yellow"
+   },
+   {
+    "md": 12,
+    "minute": "56",
+    "player": "Oudin",
+    "type": "yellow"
+   },
+   {
+    "md": 12,
+    "minute": "81",
+    "player": "Kafú",
+    "type": "yellow"
+   },
+   {
+    "md": 13,
+    "minute": "67",
+    "player": "Singh",
+    "type": "yellow"
+   },
+   {
+    "md": 13,
+    "minute": "89",
+    "player": "Gomes",
+    "type": "yellow"
+   },
+   {
+    "md": 13,
+    "minute": "90+3",
+    "player": "Caro",
+    "type": "yellow"
+   },
+   {
+    "md": 14,
+    "minute": "6",
+    "player": "Neofytou",
+    "type": "yellow"
+   },
+   {
+    "md": 14,
+    "minute": "17",
+    "player": "Davor",
+    "type": "yellow"
+   },
+   {
+    "md": 14,
+    "minute": "29",
+    "note": "Straight red, confirmed by VAR",
+    "player": "Zoke",
+    "type": "red"
+   },
+   {
+    "md": 14,
+    "minute": "61",
+    "note": "Straight red",
+    "player": "Gomes",
+    "type": "red"
+   },
+   {
+    "md": 15,
+    "minute": "31",
+    "player": "Jovetić",
+    "type": "yellow"
+   },
+   {
+    "md": 15,
+    "minute": "64",
+    "player": "Singh",
+    "type": "yellow"
+   },
+   {
+    "md": 15,
+    "minute": "90+7",
+    "player": "Kapino",
+    "type": "yellow"
+   }
+  ],
+  "cardsNote": "No AEL bookings in matchday 5. The matchday 2 report lists a yellow for \"Tavares\" without saying whether it was João or Zaír. Matchday 11 bookings come from a single final report (no minutes). Minutes are shown where reports gave them. Matchday 14 and 15 bookings agree across two final reports each.",
+  "fixtures": [
+   {
+    "big": true,
+    "date": "2026-08-30",
+    "home": true,
+    "md": 1,
+    "opp": "Anorthosis",
+    "score": {
+     "ael": 2,
+     "opp": 0
+    },
+    "time": "19:00"
+   },
+   {
+    "big": true,
+    "date": "2026-09-06",
+    "home": false,
+    "md": 2,
+    "opp": "APOEL",
+    "score": {
+     "ael": 0,
+     "opp": 6
+    },
+    "time": "19:00",
+    "venue": "GSP Stadium"
+   },
+   {
+    "date": "2026-09-11",
+    "home": true,
+    "md": 3,
+    "opp": "Nea Salamina",
+    "score": {
+     "ael": 2,
+     "opp": 1
+    },
+    "time": "20:00"
+   },
+   {
+    "date": "2026-09-18",
+    "home": false,
+    "md": 4,
+    "opp": "Pafos FC",
+    "score": {
+     "ael": 2,
+     "opp": 0
+    },
+    "time": "20:00",
+    "venue": "Stelios Kyriakides"
+   },
+   {
+    "date": "2026-10-11",
+    "home": true,
+    "md": 5,
+    "opp": "Omonia 29 Maiou",
+    "score": {
+     "ael": 2,
+     "opp": 1
+    },
+    "time": "19:00"
+   },
+   {
+    "date": "2026-10-18",
+    "home": false,
+    "md": 6,
+    "opp": "Omonia Aradippou",
+    "score": {
+     "ael": 2,
+     "opp": 0
+    },
+    "time": "18:00",
+    "venue": "AEK Arena"
+   },
+   {
+    "date": "2026-10-25",
+    "derby": true,
+    "home": true,
+    "md": 7,
+    "opp": "Aris Limassol",
+    "score": {
+     "ael": 1,
+     "opp": 3
+    },
+    "time": "19:00"
+   },
+   {
+    "big": true,
+    "date": "2026-10-31",
+    "home": false,
+    "md": 8,
+    "opp": "Omonia Nicosia",
+    "score": {
+     "ael": 0,
+     "opp": 2
+    },
+    "time": "19:00",
+    "venue": "GSP Stadium"
+   },
+   {
+    "date": "2026-11-07",
+    "home": true,
+    "md": 9,
+    "opp": "Krasava ENY",
+    "score": {
+     "ael": 3,
+     "opp": 1
+    },
+    "time": "16:00"
+   },
+   {
+    "date": "2026-11-22",
+    "home": false,
+    "md": 10,
+    "opp": "Karmiotissa",
+    "score": {
+     "ael": 2,
+     "opp": 1
+    },
+    "time": "17:00",
+    "venue": "Stelios Kyriakides"
+   },
+   {
+    "date": "2026-11-27",
+    "home": true,
+    "md": 11,
+    "opp": "Olympiakos Nicosia",
+    "score": {
+     "ael": 1,
+     "opp": 1
+    },
+    "time": "19:00"
+   },
+   {
+    "big": true,
+    "date": "2026-12-01",
+    "home": false,
+    "md": 12,
+    "opp": "AEK Larnaca",
+    "score": {
+     "ael": 1,
+     "opp": 1
+    },
+    "time": "19:00",
+    "venue": "AEK Arena"
+   },
+   {
+    "date": "2026-12-06",
+    "derby": true,
+    "home": true,
+    "md": 13,
+    "opp": "Apollon Limassol",
+    "score": {
+     "ael": 1,
+     "opp": 0
+    },
+    "time": "19:00"
+   },
+   {
+    "big": true,
+    "date": "2026-12-13",
+    "home": false,
+    "md": 14,
+    "opp": "Anorthosis",
+    "score": {
+     "ael": 0,
+     "opp": 1
+    },
+    "time": "16:00",
+    "venue": "Antonis Papadopoulos"
+   },
+   {
+    "big": true,
+    "date": "2026-12-20",
+    "home": true,
+    "md": 15,
+    "opp": "APOEL",
+    "score": {
+     "ael": 4,
+     "opp": 2
+    },
+    "time": "19:00"
+   },
+   {
+    "date": "2027-01-02",
+    "home": false,
+    "md": 16,
+    "opp": "Nea Salamina",
+    "time": "19:00",
+    "venue": "Ammochostos Epistrofi"
+   },
+   {
+    "big": true,
+    "date": "2027-01-08",
+    "home": true,
+    "md": 17,
+    "opp": "Pafos FC",
+    "time": "19:00"
+   },
+   {
+    "date": "2027-01-12",
+    "home": false,
+    "md": 18,
+    "opp": "Omonia 29 Maiou",
+    "time": "20:00"
+   },
+   {
+    "date": "2027-01-19",
+    "home": true,
+    "md": 19,
+    "opp": "Omonia Aradippou",
+    "time": "19:00"
+   },
+   {
+    "date": "2027-01-24",
+    "derby": true,
+    "home": false,
+    "md": 20,
+    "opp": "Aris Limassol",
+    "time": "19:00",
+    "venue": "Alphamega Stadium"
+   },
+   {
+    "big": true,
+    "date": "2027-02-01",
+    "home": true,
+    "md": 21,
+    "opp": "Omonia Nicosia",
+    "time": "19:00"
+   },
+   {
+    "date": null,
+    "home": false,
+    "md": 22,
+    "opp": "Krasava ENY",
+    "time": null
+   },
+   {
+    "date": null,
+    "home": true,
+    "md": 23,
+    "opp": "Karmiotissa",
+    "time": null
+   },
+   {
+    "date": null,
+    "home": false,
+    "md": 24,
+    "opp": "Olympiakos Nicosia",
+    "time": null
+   },
+   {
+    "big": true,
+    "date": null,
+    "home": true,
+    "md": 25,
+    "opp": "AEK Larnaca",
+    "time": null
+   },
+   {
+    "date": null,
+    "derby": true,
+    "home": false,
+    "md": 26,
+    "opp": "Apollon Limassol",
+    "time": null
+   }
+  ],
+  "goals": [
+   {
+    "md": 1,
+    "minute": "42",
+    "player": "Tsatakovic"
+   },
+   {
+    "md": 1,
+    "minute": "50",
+    "player": "Gomis"
+   },
+   {
+    "md": 3,
+    "minute": "42",
+    "pen": true,
+    "player": "Conceição"
+   },
+   {
+    "md": 3,
+    "minute": "90+6",
+    "player": "Gomes"
+   },
+   {
+    "md": 4,
+    "minute": "46",
+    "player": "Mougé"
+   },
+   {
+    "md": 4,
+    "minute": "53",
+    "player": "Singh"
+   },
+   {
+    "md": 5,
+    "minute": "60",
+    "player": "Zaír Tavares"
+   },
+   {
+    "md": 5,
+    "minute": "81",
+    "player": "Oudin"
+   },
+   {
+    "md": 6,
+    "minute": "61",
+    "player": "Singh"
+   },
+   {
+    "md": 6,
+    "minute": "63",
+    "player": "Jeffrey"
+   },
+   {
+    "md": 7,
+    "minute": "90",
+    "pen": true,
+    "player": "Jovetić"
+   },
+   {
+    "md": 9,
+    "minute": "33",
+    "player": "Singh"
+   },
+   {
+    "md": 9,
+    "minute": "76",
+    "player": "Caro"
+   },
+   {
+    "md": 9,
+    "minute": "88",
+    "player": "Zaír Tavares"
+   },
+   {
+    "md": 10,
+    "minute": "62",
+    "player": "Singh"
+   },
+   {
+    "md": 10,
+    "minute": "87",
+    "player": "Jeffrey"
+   },
+   {
+    "md": 11,
+    "minute": "83",
+    "player": "Jeffrey"
+   },
+   {
+    "md": 12,
+    "minute": "27",
+    "player": "João Tavares"
+   },
+   {
+    "md": 13,
+    "minute": "43",
+    "player": "Gomes"
+   },
+   {
+    "md": 15,
+    "minute": "8",
+    "player": "Singh"
+   },
+   {
+    "md": 15,
+    "minute": "12",
+    "player": "Jovetić"
+   },
+   {
+    "md": 15,
+    "minute": "85",
+    "player": "Jovetić"
+   },
+   {
+    "md": 15,
+    "minute": "90+2",
+    "player": "Singh"
+   }
+  ],
+  "standing": {
+   "position": 5
+  },
+  "table": [
+   {
+    "d": 3,
+    "l": 2,
+    "p": 15,
+    "pts": 33,
+    "team": "AEK Larnaca",
+    "w": 10
+   },
+   {
+    "d": 6,
+    "l": 1,
+    "p": 15,
+    "pts": 30,
+    "team": "Omonia Nicosia",
+    "w": 8
+   },
+   {
+    "d": 3,
+    "l": 3,
+    "p": 15,
+    "pts": 30,
+    "team": "APOEL",
+    "w": 9
+   },
+   {
+    "d": 3,
+    "l": 3,
+    "p": 15,
+    "pts": 30,
+    "team": "Aris Limassol",
+    "w": 9
+   },
+   {
+    "d": 2,
+    "l": 4,
+    "p": 15,
+    "pts": 29,
+    "team": "AEL Limassol",
+    "w": 9
+   },
+   {
+    "d": 6,
+    "l": 2,
+    "p": 15,
+    "pts": 27,
+    "team": "Pafos FC",
+    "w": 7
+   },
+   {
+    "d": 4,
+    "l": 4,
+    "p": 15,
+    "pts": 25,
+    "team": "Apollon Limassol",
+    "w": 7
+   },
+   {
+    "d": 0,
+    "l": 9,
+    "p": 15,
+    "pts": 18,
+    "team": "Anorthosis",
+    "w": 6
+   },
+   {
+    "d": 2,
+    "l": 8,
+    "p": 15,
+    "pts": 17,
+    "team": "Nea Salamina",
+    "w": 5
+   },
+   {
+    "d": 3,
+    "l": 9,
+    "p": 15,
+    "pts": 12,
+    "team": "Omonia 29 Maiou",
+    "w": 3
+   },
+   {
+    "d": 2,
+    "l": 10,
+    "p": 15,
+    "pts": 11,
+    "team": "Krasava ENY",
+    "w": 3
+   },
+   {
+    "d": 8,
+    "l": 6,
+    "p": 15,
+    "pts": 11,
+    "team": "Olympiakos Nicosia",
+    "w": 1
+   },
+   {
+    "d": 3,
+    "l": 10,
+    "p": 15,
+    "pts": 9,
+    "team": "Karmiotissa",
+    "w": 2
+   },
+   {
+    "d": 5,
+    "l": 9,
+    "p": 15,
+    "pts": 8,
+    "team": "Omonia Aradippou",
+    "w": 1
+   }
+  ],
+  "tableAfter": 15,
+  "updatedAt": "2026-12-22T07:46:13Z"
+ },
+ "insights": {
+  "afterMd": 15,
+  "checked": "2026-12-29",
+  "concededBy15": [
+   3,
+   3,
+   2,
+   3,
+   4,
+   5
+  ],
+  "injuries": [
+   {
+    "player": "Yannick Gomis",
+    "since": "2026-08-30",
+    "what": "Broken ankle"
+   },
+   {
+    "player": "Hamza Čataković",
+    "since": "2026-08-30",
+    "what": "Cruciate ligament surgery"
+   },
+   {
+    "player": "François Régis Mughe",
+    "since": "2026-11-20",
+    "what": "Hamstring strain"
+   },
+   {
+    "player": "Remi Oudin",
+    "since": "2026-12-20",
+    "what": "Ankle injury"
+   }
+  ],
+  "players": [
+   {
+    "a": 3,
+    "g": 6,
+    "gs": 13,
+    "mp": 14,
+    "n": "Luther Singh",
+    "v": 2570
+   },
+   {
+    "a": 3,
+    "g": 3,
+    "gs": 7,
+    "mp": 9,
+    "n": "Stevan Jovetić",
+    "v": 167
+   },
+   {
+    "a": 0,
+    "g": 3,
+    "gs": 3,
+    "mp": 9,
+    "n": "Geoffrey Chinedu",
+    "v": 3070
+   },
+   {
+    "a": 3,
+    "g": 0,
+    "gs": 8,
+    "mp": 12,
+    "n": "Ivan Milosavljević",
+    "v": 2680
+   },
+   {
+    "a": 0,
+    "g": 2,
+    "gs": 11,
+    "mp": 13,
+    "n": "Diogo Gomes",
+    "v": 92
+   },
+   {
+    "a": 0,
+    "g": 2,
+    "gs": 8,
+    "mp": 14,
+    "n": "Jair Tavares",
+    "v": 591
+   },
+   {
+    "a": 1,
+    "g": 1,
+    "gs": 14,
+    "mp": 14,
+    "n": "Remi Oudin",
+    "v": 1260
+   },
+   {
+    "a": 1,
+    "g": 1,
+    "gs": 9,
+    "mp": 14,
+    "n": "Sérgio Conceição",
+    "v": 2570
+   },
+   {
+    "a": 1,
+    "g": 1,
+    "gs": 7,
+    "mp": 9,
+    "n": "François Régis Mughe",
+    "v": 427
+   },
+   {
+    "a": 2,
+    "g": 0,
+    "gs": 2,
+    "mp": 5,
+    "n": "Cafú",
+    "v": 494
+   },
+   {
+    "a": 0,
+    "g": 1,
+    "gs": 11,
+    "mp": 14,
+    "n": "João Tavares",
+    "v": 1240
+   },
+   {
+    "a": 0,
+    "g": 1,
+    "gs": 8,
+    "mp": 11,
+    "n": "Andreas Karo",
+    "v": 1310
+   },
+   {
+    "a": 0,
+    "g": 1,
+    "gs": 1,
+    "mp": 1,
+    "n": "Yannick Gomis",
+    "v": 958
+   },
+   {
+    "a": 0,
+    "g": 1,
+    "gs": 1,
+    "mp": 1,
+    "n": "Hamza Čataković",
+    "v": 1300
+   },
+   {
+    "a": 0,
+    "g": 0,
+    "gs": 15,
+    "mp": 15,
+    "n": "Stefanos Kapino",
+    "v": 931
+   },
+   {
+    "a": 0,
+    "g": 0,
+    "gs": 10,
+    "mp": 14,
+    "n": "Davor Zdravkovski",
+    "v": 1990
+   },
+   {
+    "a": 0,
+    "g": 0,
+    "gs": 11,
+    "mp": 12,
+    "n": "Evagoras Antoniou",
+    "v": 1320
+   },
+   {
+    "a": 0,
+    "g": 0,
+    "gs": 8,
+    "mp": 12,
+    "n": "Giorgos Papageorgiou",
+    "v": 1170
+   },
+   {
+    "a": 0,
+    "g": 0,
+    "gs": 8,
+    "mp": 11,
+    "n": "Kypros Neofytou",
+    "v": 432
+   },
+   {
+    "a": 0,
+    "g": 0,
+    "gs": 4,
+    "mp": 9,
+    "n": "Bruno Almeida",
+    "v": 800
+   },
+   {
+    "a": 0,
+    "g": 0,
+    "gs": 3,
+    "mp": 9,
+    "n": "Danil Paroutis",
+    "v": 1190
+   },
+   {
+    "a": 0,
+    "g": 0,
+    "gs": 1,
+    "mp": 4,
+    "n": "Július Szőke",
+    "v": 1870
+   },
+   {
+    "a": 0,
+    "g": 0,
+    "gs": 2,
+    "mp": 3,
+    "n": "Stefano Denswil",
+    "v": 1630
+   }
+  ],
+  "possession": 47.7
+ }
+}

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AEL Limassol 2026/27 season</title>
+<meta name="description" content="AEL Limassol fixtures, results, table, scorers and cards for the 2026/27 Cyprus League season.">
+<meta name="theme-color" content="#0B2C8A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AEL">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --yellow:#FFD200; --blue:#0B2C8A; --navy:#061A55;
+  --bg:#F5F6FA; --card:#FFFFFF; --ink:#101733; --muted:#5B6485; --line:#DDE1EE;
+  --home-bg:#FFF6C7; --away-bg:#E7ECFA; --win:#157A3C; --loss:#B42318; --draw:#6B7280;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#070E26; --card:#0E1838; --ink:#EEF1FB; --muted:#9AA4C7; --line:#223063;
+    --home-bg:#2A2608; --away-bg:#14214D; --win:#4ADE80; --loss:#F87171; --draw:#A1A1AA;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#070E26; --card:#0E1838; --ink:#EEF1FB; --muted:#9AA4C7; --line:#223063;
+  --home-bg:#2A2608; --away-bg:#14214D; --win:#4ADE80; --loss:#F87171; --draw:#A1A1AA;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px 48px}
+.cond{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
+
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:10px;
+  background:repeating-linear-gradient(90deg,var(--yellow) 0 40px,var(--navy) 40px 80px)}
+.hero .wrap{padding-top:22px;padding-bottom:40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.club{font-weight:700;font-size:1.05rem;letter-spacing:.02em;color:var(--yellow);margin:0}
+h1{font-weight:800;font-size:clamp(2.4rem,10vw,4.4rem);line-height:.92;margin:10px 0 6px}
+.hero .when{font-size:1.02rem;color:#DCE3FF;margin:0 0 20px}
+.board{display:flex;gap:10px;flex-wrap:wrap}
+.cell{background:var(--navy);border-radius:6px;padding:10px 14px;min-width:78px;text-align:center}
+.cell b{display:block;font-size:2.2rem;line-height:1;color:var(--yellow);font-variant-numeric:tabular-nums}
+.cell span{font-size:.8rem;color:#B9C4EE}
+.stats{display:flex;gap:22px;flex-wrap:wrap;margin:24px 0 0}
+.stat b{display:block;font-size:1.9rem;line-height:1;color:#fff}
+.stat span{font-size:.82rem;color:#B9C4EE}
+.form{display:flex;gap:5px;margin-top:4px}
+.form i{font-style:normal;font-weight:700;font-size:.85rem;width:24px;height:24px;border-radius:4px;
+  display:grid;place-items:center;color:#fff}
+.form .W{background:#1F9D55}.form .L{background:#D23B2E}.form .D{background:#6B7280}
+
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 12px}
+.filters button{font:inherit;font-weight:600;font-size:.92rem;border:2px solid var(--blue);
+  background:transparent;color:var(--ink);padding:7px 16px;border-radius:999px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--blue);color:#fff}
+.filters button:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.updated{color:var(--muted);font-size:.88rem;margin:0 0 18px}
+
+h2{font-size:1.5rem;font-weight:800;margin:26px 0 10px}
+h2 small{font-family:Archivo,sans-serif;font-weight:500;font-size:.85rem;color:var(--muted);margin-left:6px}
+ol{list-style:none;margin:0;padding:0}
+li.fx{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-left:6px solid var(--blue);
+  border-radius:4px;padding:13px 16px;margin-bottom:9px}
+li.fx.home{border-left-color:var(--yellow)}
+li.fx.next{box-shadow:0 0 0 3px var(--yellow)}
+li.fx.tba{border-style:dashed;border-left-style:solid}
+.md{text-align:center;line-height:1}
+.md b{display:block;font-size:1.9rem;font-weight:800}
+.md span{font-size:.72rem;color:var(--muted)}
+.opp{font-weight:600;font-size:1.06rem;margin:0}
+.meta{margin:2px 0 0;color:var(--muted);font-size:.88rem}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.tag{font-size:.74rem;font-weight:600;padding:2px 8px;border-radius:3px;background:var(--away-bg)}
+.tag.hot{background:var(--yellow);color:var(--navy)}
+.side{text-align:center;min-width:64px}
+.ha{display:block;font-size:.8rem;font-weight:600;color:var(--muted)}
+.time{display:block;font-size:1.3rem;font-weight:800;font-variant-numeric:tabular-nums}
+.score{display:block;font-size:1.5rem;font-weight:800;font-variant-numeric:tabular-nums}
+.res-W .score{color:var(--win)} .res-L .score{color:var(--loss)} .res-D .score{color:var(--draw)}
+.empty{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;color:var(--muted)}
+.tabs{display:flex;gap:0;margin:22px 0 0;border-bottom:2px solid var(--line)}
+.tabs button{font:inherit;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:1.25rem;
+  background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;padding:8px 18px;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--yellow)}
+.tabs button:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.panel[hidden]{display:none}
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:4px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.95rem}
+th,td{padding:8px 10px;text-align:center;white-space:nowrap}
+th{font-size:.8rem;color:var(--muted);font-weight:600;border-bottom:1px solid var(--line)}
+td.team,th.team{text-align:left}
+tbody tr+tr td{border-top:1px solid var(--line)}
+tr.ael td{background:var(--home-bg);font-weight:700}
+td.pts{font-weight:700}
+.note{color:var(--muted);font-size:.86rem;margin:8px 0 0}
+.scorer{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;background:var(--card);
+  border:1px solid var(--line);border-radius:4px;padding:10px 14px;margin-bottom:8px}
+.scorer .name{font-weight:600}
+.scorer .n{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:1.6rem;line-height:1}
+.scorer .bar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--away-bg);overflow:hidden}
+.scorer .bar i{display:block;height:100%;background:var(--blue)}
+.scorer .det{grid-column:1/-1;color:var(--muted);font-size:.84rem}
+.cardrow{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);
+  border-radius:4px;padding:10px 14px;margin-bottom:8px}
+.chip{flex:none;width:16px;height:22px;border-radius:2px;margin-top:2px}
+.chip.red{background:#D23B2E}.chip.yellow{background:#F5C400}
+.chip.sm{display:inline-block;width:10px;height:14px;margin:0 6px -2px 0;border-radius:2px}
+table.cards td.when{white-space:normal;font-size:.86rem;color:var(--muted);line-height:1.7}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.cardrow p{margin:0}.cardrow .det{color:var(--muted);font-size:.84rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:10px 14px}
+.fact b{display:block;font-size:1.7rem;line-height:1.1}
+.fact span{font-size:.84rem;color:var(--muted)}
+.per{display:grid;grid-template-columns:52px 1fr;gap:4px 10px;align-items:center;padding:8px 14px}
+.per+.per{border-top:1px solid var(--line)}
+.per .lab{font-size:.86rem;font-weight:600}
+.per .ln{display:flex;align-items:center;gap:8px;font-size:.84rem;font-variant-numeric:tabular-nums}
+.per .ln i,.key i{display:block;height:9px;border-radius:2px;background:#3D68E8}
+.per .ln.c i,.key i.c{background:#D23B2E}
+.key{display:flex;gap:16px;font-size:.84rem;color:var(--muted);margin:0 0 8px}
+.key span{display:flex;align-items:center;gap:6px}.key i{width:12px}
+.share{font:inherit;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:1.05rem;
+  background:var(--yellow);color:var(--navy);border:0;border-radius:999px;padding:8px 18px;cursor:pointer}
+.share:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.hero .sub{margin:8px 0 0;font-size:.88rem;color:#DCE3FF;min-height:1.3em}
+footer{color:var(--muted);font-size:.82rem;margin-top:26px}
+@media (max-width:420px){
+  li.fx{grid-template-columns:44px 1fr auto;gap:10px;padding:12px}
+  .md b{font-size:1.5rem}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <p class="club cond">AEL Limassol · Cyprus League by Stoiximan 2026/27</p>
+      <button type="button" class="share" id="share">Share</button>
+    </div>
+    <p class="sub" id="sub" aria-live="polite"></p>
+    <h1 class="cond" id="next-title">Loading the season…</h1>
+    <p class="when" id="next-when"></p>
+    <div class="board cond" id="countdown" aria-live="polite"></div>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" id="tab-fx" aria-controls="panel-fx" aria-selected="true">Fixtures</button>
+    <button type="button" role="tab" id="tab-st" aria-controls="panel-st" aria-selected="false">Stats</button>
+  </div>
+  <section class="panel" id="panel-fx" role="tabpanel" aria-labelledby="tab-fx">
+  <div class="filters" role="group" aria-label="Filter games">
+    <button type="button" data-f="all" aria-pressed="true">All games</button>
+    <button type="button" data-f="home" aria-pressed="false">Home</button>
+    <button type="button" data-f="away" aria-pressed="false">Away</button>
+  </div>
+  <p class="updated" id="updated"></p>
+  <div id="sections"></div>
+  </section>
+  <section class="panel" id="panel-st" role="tabpanel" aria-labelledby="tab-st" hidden>
+    <div id="stats-body"></div>
+  </section>
+  <footer>Kick-off times are Cyprus local time. Matchdays 17–26 mirror matchdays 4–13 with home and away swapped; dates appear as the Cyprus FA announces them.</footer>
+</main>
+
+<script>
+let season = null, insights = null, filter = "all";
+
+// Cyprus: UTC+3 until the last Sunday of October, UTC+2 until the last Sunday of March
+function lastSunday(y, m){ const d = new Date(Date.UTC(y, m+1, 0)); d.setUTCDate(d.getUTCDate() - d.getUTCDay()); return d; }
+function toDate(date, time){
+  if (!date) return null;
+  const t = time || "12:00";
+  const naive = new Date(`${date}T${t}:00Z`);
+  const y = naive.getUTCFullYear();
+  const summer = naive >= lastSunday(y, 2) && naive < lastSunday(y, 9);
+  return new Date(naive.getTime() - (summer ? 3 : 2) * 3600e3);
+}
+const fmtDay = d => d.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",timeZone:"Asia/Nicosia"});
+const fmtShort = d => d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",timeZone:"Asia/Nicosia"});
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const venueOf = f => f.home ? "Alphamega Stadium" : (f.venue || "");
+const label = f => f.home ? `AEL v ${f.opp}` : `${f.opp} v AEL`;
+const result = f => !f.score ? null : f.score.ael > f.score.opp ? "W" : f.score.ael < f.score.opp ? "L" : "D";
+
+function nextGame(){
+  const now = Date.now();
+  return season.fixtures.find(f => !f.score && f.date && toDate(f.date, f.time || "23:59").getTime() + 2*3600e3 > now);
+}
+
+function renderHero(){
+  const n = nextGame();
+  const title = document.getElementById("next-title"), when = document.getElementById("next-when");
+  if (n){
+    title.textContent = label(n);
+    const d = toDate(n.date, n.time);
+    when.textContent = `Next up · Matchday ${n.md}, ${fmtDay(d)}${n.time ? " at " + n.time : ", kick-off time to be confirmed"}${venueOf(n) ? " · " + venueOf(n) : ""}`;
+  } else {
+    title.textContent = "No dated games left";
+    when.textContent = "The next fixtures appear here once they are announced.";
+  }
+  const played = season.fixtures.filter(f => f.score);
+  const w = played.filter(f => result(f)==="W").length, d = played.filter(f => result(f)==="D").length, l = played.filter(f => result(f)==="L").length;
+  const gf = played.reduce((a,f)=>a+f.score.ael,0), ga = played.reduce((a,f)=>a+f.score.opp,0);
+  const st = season.standing || {};
+  const form = played.slice(-5).map(f => `<i class="${result(f)}">${result(f)}</i>`).join("");
+  document.getElementById("stats").innerHTML = `
+    ${st.position ? `<div class="stat cond"><b>${st.position}${["th","st","nd","rd"][(st.position%100>10&&st.position%100<14)?0:Math.min(st.position%10,4)%4] || "th"}</b><span>in the table</span></div>` : ""}
+    <div class="stat cond"><b>${w*3+d}</b><span>points</span></div>
+    <div class="stat cond"><b>${w}-${d}-${l}</b><span>won, drawn, lost</span></div>
+    <div class="stat cond"><b>${gf}:${ga}</b><span>goals</span></div>
+    ${form ? `<div class="stat"><div class="form cond">${form}</div><span style="font-size:.82rem;color:#B9C4EE">last ${Math.min(5,played.length)}</span></div>` : ""}`;
+}
+
+let timer;
+function tick(){
+  const box = document.getElementById("countdown");
+  const n = season && nextGame();
+  if (!n || !n.time){ box.innerHTML = ""; return; }
+  let ms = toDate(n.date, n.time) - new Date();
+  if (ms <= 0){ box.innerHTML = '<div class="cell"><b>Live</b><span>kicked off</span></div>'; return; }
+  const d = Math.floor(ms/864e5); ms -= d*864e5;
+  const h = Math.floor(ms/36e5); ms -= h*36e5;
+  const m = Math.floor(ms/6e4);
+  box.innerHTML = [[d,"days"],[h,"hours"],[m,"minutes"]]
+    .map(([v,l]) => `<div class="cell"><b>${String(v).padStart(2,"0")}</b><span>${l}</span></div>`).join("");
+}
+
+function row(f, next){
+  const r = result(f);
+  const cls = ["fx", f.home?"home":"away", f===next?"next":"", !f.date?"tba":"", r?"res-"+r:""].join(" ");
+  const d = toDate(f.date, f.time);
+  const dateText = d ? fmtShort(d) : (f.dateNote || "Date to be announced");
+  const venue = venueOf(f);
+  const tags = [];
+  if (f===next) tags.push('<span class="tag hot">Next match</span>');
+  if (f.derby) tags.push('<span class="tag hot">Limassol derby</span>');
+  if (f.big) tags.push('<span class="tag">Big game</span>');
+  const side = f.score
+    ? `<span class="score cond">${f.score.ael}–${f.score.opp}</span><span class="ha">${r==="W"?"Won":r==="L"?"Lost":"Draw"}, ${f.home?"home":"away"}</span>`
+    : `<span class="time cond">${f.time || (f.date ? "TBC" : "–")}</span><span class="ha">${f.home?"Home":"Away"}</span>`;
+  return `<li class="${cls}">
+    <div class="md cond"><b>${f.md}</b><span>MD</span></div>
+    <div>
+      <p class="opp">${f.home ? "vs " : "at "}${esc(f.opp)}</p>
+      <p class="meta">${dateText}${venue ? " · " + esc(venue) : ""}</p>
+      ${tags.length ? `<div class="tags">${tags.join("")}</div>` : ""}
+    </div>
+    <div class="side">${side}</div>
+  </li>`;
+}
+
+function renderList(){
+  const next = nextGame();
+  const keep = f => filter==="all" || (filter==="home") === f.home;
+  const groups = [
+    ["Results", season.fixtures.filter(f => f.score)],
+    ["Coming up", season.fixtures.filter(f => !f.score && f.date)],
+    ["Rest of the regular season", season.fixtures.filter(f => !f.score && !f.date)]
+  ];
+  document.getElementById("sections").innerHTML = groups.map(([title, list]) => {
+    const shown = list.filter(keep);
+    if (!shown.length) return "";
+    return `<h2 class="cond">${title}<small>${shown.length} ${shown.length===1?"game":"games"}</small></h2><ol>${shown.map(f => row(f, next)).join("")}</ol>`;
+  }).join("");
+  const u = season.updatedAt ? new Date(season.updatedAt) : null;
+  document.getElementById("updated").textContent = u
+    ? `Results last updated ${u.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Nicosia"})}` : "";
+}
+
+function deeperStats(){
+  const out = [];
+  const pl = season.fixtures.filter(f => f.score);
+  if (!pl.length) return out;
+  const rec = l => { const c = r => l.filter(f => result(f)===r).length; return `${c("W")}-${c("D")}-${c("L")}`; };
+  const ga = pl.reduce((a,f)=>a+f.score.opp,0);
+  const fact = (v,t) => `<div class="fact"><b class="cond">${v}</b><span>${t}</span></div>`;
+  const base = g => parseInt(g.minute,10) || 0;
+  const goals = season.goals || [];
+  const late = goals.filter(g => base(g) > 75).length;
+  const ins = insights;
+  out.push(`<h2 class="cond">Behind the results<small>${pl.length} league games</small></h2><div class="facts">
+    ${fact(rec(pl.filter(f=>f.home)),"at home (W-D-L)")}
+    ${fact(rec(pl.filter(f=>!f.home)),"away (W-D-L)")}
+    ${fact(pl.filter(f=>f.score.opp===0).length,"clean sheets")}
+    ${fact((ga/pl.length).toFixed(1),"conceded per game")}
+    ${fact(pl.filter(f=>f.score.ael-f.score.opp===1).length,"wins by one goal")}
+    ${goals.length ? fact(`${late} of ${goals.length}`,"goals after minute 75") : ""}
+    ${ins && ins.possession ? fact(esc(ins.possession)+"%",`average possession, to MD${esc(ins.afterMd)}`) : ""}</div>`);
+  if (goals.length){
+    const b = [0,0,0,0,0,0];
+    goals.forEach(g => b[Math.min(5, Math.max(0, Math.ceil(base(g)/15)-1))]++);
+    const c = ins && ins.concededBy15;
+    const max = Math.max(...b, ...(c||[]), 1);
+    const ln = (n,k) => `<span class="ln ${k}"><i style="width:${(+n||0)/max*85}%"></i>${+n||0}</span>`;
+    out.push(`<h2 class="cond">When the goals come</h2><p class="key"><span><i></i>Scored</span>${c?`<span><i class="c"></i>Conceded, to MD${esc(ins.afterMd)}</span>`:""}</p>
+    <div class="tablewrap">${["1–15","16–30","31–45","46–60","61–75","76–90"].map((l,i)=>`<div class="per"><span class="lab">${l}'</span><div>${ln(b[i],"")}${c?ln(c[i],"c"):""}</div></div>`).join("")}</div>
+    <p class="note">Added time counts in the period it follows.</p>`);
+  }
+  if (ins && ins.players){
+    const val = v => v>=1000 ? `€${(v/1000).toFixed(2)}m` : `€${+v||0}k`;
+    const day = ins.checked ? fmtDay(toDate(ins.checked)) : "";
+    out.push(`<h2 class="cond">Players<small>after matchday ${esc(ins.afterMd)}</small></h2>
+    <div class="tablewrap"><table><thead><tr><th class="team">Player</th><th>Games</th><th>Starts</th><th>Goals</th><th>Assists</th><th>Value</th></tr></thead>
+    <tbody>${ins.players.map(p=>`<tr><td class="team">${esc(p.n)}</td><td>${+p.mp||0}</td><td>${+p.gs||0}</td><td>${+p.g||"–"}</td><td>${+p.a||"–"}</td><td>${val(p.v)}</td></tr>`).join("")}</tbody></table></div>
+    <p class="note">Player figures and estimated values: BeSoccer. Possession, conceded times and injuries: AiScore. Checked ${day}. Sites count appearances differently.</p>`);
+    if ((ins.injuries||[]).length) out.push(`<h2 class="cond">Injured<small>as listed ${day}</small></h2>` + ins.injuries.map(x=>`<div class="cardrow"><div><p><strong>${esc(x.player)}</strong></p><p class="det">${esc(x.what)}${x.since?", since "+fmtShort(toDate(x.since)):""}</p></div></div>`).join(""));
+  }
+  return out;
+}
+
+function renderStats(){
+  const el = document.getElementById("stats-body");
+  const out = [];
+  const t = season.table || [];
+  if (t.length){
+    out.push(`<h2 class="cond">League table<small>after matchday ${season.tableAfter || "?"}</small></h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>#</th><th class="team">Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead>
+      <tbody>${t.map((r,i)=>`<tr class="${r.team==="AEL Limassol"?"ael":""}"><td>${i+1}</td><td class="team">${esc(r.team)}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td class="pts">${r.pts}</td></tr>`).join("")}</tbody>
+    </table></div>`);
+  }
+  out.push(...deeperStats());
+  const goals = season.goals || [];
+  if (goals.length){
+    const by = {};
+    goals.forEach(g => (by[g.player] = by[g.player] || []).push(g));
+    const rows = Object.entries(by).sort((a,b)=>b[1].length-a[1].length || a[0].localeCompare(b[0]));
+    const max = rows[0][1].length;
+    const opp = md => (season.fixtures.find(f=>f.md===md)||{}).opp || "";
+    out.push(`<h2 class="cond">Scorers<small>${goals.length} league goals</small></h2>` + rows.map(([name, gs]) => `
+      <div class="scorer"><span class="name">${esc(name)}</span><span class="n">${gs.length}</span>
+        <span class="bar"><i style="width:${gs.length/max*100}%"></i></span>
+        <span class="det">${gs.map(g=>`${g.minute}'${g.pen?" pen":""} v ${esc(opp(g.md))}`).join(", ")}</span></div>`).join(""));
+  }
+  const cards = season.cards || [];
+  if (cards.length){
+    const opp = md => (season.fixtures.find(f=>f.md===md)||{}).opp || "";
+    const by = {};
+    cards.forEach(c => { const p = by[c.player] = by[c.player] || {y:0, r:0, list:[]}; c.type==="red" ? p.r++ : p.y++; p.list.push(c); });
+    const rows = Object.entries(by).sort((a,b)=> (b[1].r-a[1].r) || (b[1].y-a[1].y) || a[0].localeCompare(b[0]));
+    const ty = cards.filter(c=>c.type!=="red").length, tr = cards.filter(c=>c.type==="red").length;
+    const chip = t => `<span class="chip sm ${t}" aria-hidden="true"></span>`;
+    out.push(`<h2 class="cond">Cards<small>${ty} yellow, ${tr} red</small></h2>
+    <div class="tablewrap"><table class="cards">
+      <thead><tr><th class="team">Player</th><th><span class="chip sm yellow" aria-hidden="true"></span><span class="vh">Yellow</span></th><th><span class="chip sm red" aria-hidden="true"></span><span class="vh">Red</span></th><th class="team">When</th></tr></thead>
+      <tbody>${rows.map(([name,p]) => `<tr><td class="team"><strong>${esc(name)}</strong></td><td>${p.y||"–"}</td><td>${p.r||"–"}</td>
+        <td class="team when">${p.list.sort((a,b)=>a.md-b.md).map(c=>`${chip(c.type)}MD${c.md} v ${esc(opp(c.md))}${c.minute?` ${esc(c.minute)}'`:""}`).join("<br>")}</td></tr>`).join("")}</tbody>
+    </table></div>` + (season.cardsNote ? `<p class="note">${esc(season.cardsNote)}</p>` : ""));
+  }
+  el.innerHTML = out.join("") || '<p class="empty">No stats yet.</p>';
+}
+
+document.querySelectorAll('[role="tab"]').forEach(tab => tab.addEventListener("click", () => {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t===tab; t.setAttribute("aria-selected", on);
+    document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+  });
+}));
+
+function renderAll(){ renderHero(); renderList(); renderStats(); tick(); clearInterval(timer); timer = setInterval(tick, 30000); }
+
+document.querySelectorAll(".filters button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".filters button").forEach(x => x.setAttribute("aria-pressed", x===b));
+  filter = b.dataset.f;
+  if (season) renderList();
+}));
+
+function showMissing(msg){
+  document.getElementById("next-title").textContent = "AEL Limassol";
+  document.getElementById("next-when").textContent = msg;
+}
+
+async function loadData(){
+  try {
+    const r = await fetch("data.json?t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw new Error(r.status);
+    const d = await r.json();
+    season = d.season; insights = d.insights || null;
+    renderAll();
+  } catch (e) {
+    if (!season) showMissing("The season data could not load. Check your connection and reload.");
+  }
+}
+loadData();
+// pick up new results without a reload when the app comes back to the screen
+document.addEventListener("visibilitychange", () => { if (!document.hidden) loadData(); });
+
+const sub = document.getElementById("sub");
+document.getElementById("share").addEventListener("click", async () => {
+  const data = {title: "AEL Limassol 2026/27", text: "AEL fixtures, results and stats", url: location.href};
+  try {
+    if (navigator.share) { await navigator.share(data); return; }
+    await navigator.clipboard.writeText(location.href);
+    sub.textContent = "Link copied. Paste it to your friends.";
+  } catch (e) {
+    if (e && e.name === "AbortError") return;
+    sub.textContent = "Copy this link: " + location.href;
+  }
+});
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+</body>
+</html>
